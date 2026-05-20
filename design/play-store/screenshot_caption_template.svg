@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030810"/>
+      <stop offset="100%" stop-color="#0b1a22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#4b6770" stroke-width="2">
+    <path d="M80 180H1000"/><path d="M80 260H1000"/><path d="M80 340H1000"/><path d="M80 420H1000"/><path d="M80 500H1000"/><path d="M80 580H1000"/>
+    <path d="M80 180V580"/><path d="M160 180V580"/><path d="M240 180V580"/><path d="M320 180V580"/><path d="M400 180V580"/><path d="M480 180V580"/><path d="M560 180V580"/><path d="M640 180V580"/><path d="M720 180V580"/><path d="M800 180V580"/><path d="M880 180V580"/><path d="M960 180V580"/>
+  </g>
+  <text x="540" y="980" text-anchor="middle" fill="#f3fff5" font-size="108" font-family="Arial, Helvetica, sans-serif" font-weight="700">Swipe. Eat. Grow.</text>
+  <text x="540" y="1080" text-anchor="middle" fill="#99f6a0" font-size="52" font-family="Arial, Helvetica, sans-serif">Offline • No Ads</text>
+  <text x="540" y="120" text-anchor="middle" fill="#deffe3" font-size="74" font-family="Arial, Helvetica, sans-serif" font-weight="700">Snake Classic</text>
+</svg>
