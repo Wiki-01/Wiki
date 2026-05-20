@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040912"/>
+      <stop offset="100%" stop-color="#0a1b22"/>
+    </linearGradient>
+    <linearGradient id="snake" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9bf8a0"/>
+      <stop offset="100%" stop-color="#1f8f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="500" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#45616c" stroke-width="1">
+    <path d="M0 50H700"/><path d="M0 100H700"/><path d="M0 150H700"/><path d="M0 200H700"/><path d="M0 250H700"/><path d="M0 300H700"/><path d="M0 350H700"/><path d="M0 400H700"/><path d="M0 450H700"/>
+    <path d="M50 0V500"/><path d="M100 0V500"/><path d="M150 0V500"/><path d="M200 0V500"/><path d="M250 0V500"/><path d="M300 0V500"/><path d="M350 0V500"/><path d="M400 0V500"/><path d="M450 0V500"/><path d="M500 0V500"/><path d="M550 0V500"/><path d="M600 0V500"/><path d="M650 0V500"/>
+  </g>
+  <g>
+    <rect x="90" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="132" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="174" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="216" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="258" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="300" y="120" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="300" y="162" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="300" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="258" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="216" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="174" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="132" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="90" y="204" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="90" y="246" width="42" height="42" rx="12" fill="url(#snake)"/>
+    <rect x="90" y="288" width="42" height="42" rx="12" fill="url(#snake)"/>
+  </g>
+  <circle cx="440" cy="272" r="18" fill="#ff4b55"/>
+  <text x="610" y="220" fill="#eaffef" font-size="78" font-family="Arial, Helvetica, sans-serif" font-weight="700">Snake Classic</text>
+  <text x="612" y="272" fill="#93f59b" font-size="34" font-family="Arial, Helvetica, sans-serif">Classic Offline Arcade</text>
+</svg>
